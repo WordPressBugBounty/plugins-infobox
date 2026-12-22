@@ -4,12 +4,9 @@
  * Plugin Name:     Infobox
  * Plugin URI:         https://essential-blocks.com
  * Description:     Highlight Your Key Features & Hold Audience Attention with Info Box Block.
- * Version:         1.3.3
+ * Version:         1.3.4
  * Author:          WPDeveloper
  * Author URI:         https://wpdeveloper.net
- * Requires at least: 6.0
- * Tested up to:    7.0
- * Requires PHP:    7.4
  * License:         GPL-3.0-or-later
  * License URI:     https://www.gnu.org/licenses/gpl-3.0.html
  * Text Domain:     infobox
@@ -29,12 +26,11 @@ if ( ! defined( 'ABSPATH' ) ) {
  * @see https://developer.wordpress.org/block-editor/tutorials/block-tutorial/applying-styles-with-stylesheets/
  */
 
-define( 'INFOBOX_VERSION', "1.3.3" );
+define( 'INFOBOX_VERSION', "1.3.4" );
 define( 'INFOBOX_ADMIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'INFOBOX_ADMIN_PATH', dirname( __FILE__ ) );
 
 require_once __DIR__ . '/includes/font-loader.php';
-require_once __DIR__ . '/includes/post-meta.php';
 require_once __DIR__ . '/includes/helpers.php';
 
 /**
